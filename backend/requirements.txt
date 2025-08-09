@@ -1,0 +1,11 @@
+fastapi==0.110.0
+uvicorn==0.23.2
+pydantic==2.6.4
+sqlalchemy[asyncio]==2.0.30
+asyncpg==0.29.0
+aioredis==2.0.1
+GitPython==3.1.40
+python-dotenv==1.0.1
+requests==2.31.0
+astroid==3.1.7
+typing_extensions==4.10.0
